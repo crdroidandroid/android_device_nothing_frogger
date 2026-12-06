@@ -22,6 +22,27 @@ NFC     | India(No) Global(Yes)
 ### Note
 Only available for the Nothing Phone (4a)
 
+## Building PixelOS 17
+
+Product: `custom_frogger` (PixelOS 17 / Android 17, branch `seventeen`).
+
+```bash
+repo init -u https://github.com/PixelOS-AOSP/android_manifest.git -b seventeen --git-lfs
+mkdir -p .repo/local_manifests
+curl -o .repo/local_manifests/frogger.xml https://raw.githubusercontent.com/FroggerLabs/android_device_nothing_frogger/seventeen/frogger.xml
+repo sync -c -j8 --force-sync --no-clone-bundle --no-tags
+
+export USE_CCACHE=1 CCACHE_EXEC=/usr/bin/ccache
+ccache -M 50G
+source build/envsetup.sh
+breakfast frogger
+m pixelos -j8
+```
+
+Run the build in `bash` (not `fish`). Keep `-j8` or lower on machines with less than ~32 GB RAM.
+
+Includes the stock Nothing Camera (`NTCamera`) and its camera HAL, provided by `vendor/nothing/frogger`.
+
 ## Device picture
 
 ![Nothing Phone (4a)](https://www.notebookcheck.net/fileadmin/Notebooks/Nothing/Phone_4a/aPic_Nothing_Phone_4a-2208.jpg)
