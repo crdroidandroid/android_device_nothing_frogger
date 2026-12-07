@@ -1,3 +1,9 @@
 allow hal_camera_default vendor_ntf_file:file r_file_perms;
 
 hal_client_domain(hal_camera_default, vendor_hal_qspmhal)
+
+# Nothing camera HAL
+get_prop(hal_camera_default, camera_config_prop)
+allow hal_camera_default fwk_camera_service:service_manager find;
+binder_call(hal_camera_default, cameraserver)
+set_prop(hal_camera_default, vendor_camera_ncf_prop)

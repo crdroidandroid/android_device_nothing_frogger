@@ -15,3 +15,6 @@ ro.vendor.nothing.          u:object_r:vendor_nothing_feature_prop:s0
 # Secure Element
 persist.vendor.se.reset      u:object_r:vendor_secure_element_prop:s0
 persist.vendor.se.streset    u:object_r:vendor_secure_element_prop:s0
+
+# Camera
+vendor.camera.ncf.    u:object_r:vendor_camera_ncf_prop:s0

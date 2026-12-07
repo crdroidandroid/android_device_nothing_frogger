@@ -3,3 +3,6 @@ vendor_internal_prop(vendor_fingerprint_prop)
 
 # Secure Element
 vendor_internal_prop(vendor_secure_element_prop)
+
+# Camera
+vendor_internal_prop(vendor_camera_ncf_prop)
