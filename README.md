@@ -35,8 +35,7 @@ repo sync -c -j8 --force-sync --no-clone-bundle --no-tags
 export USE_CCACHE=1 CCACHE_EXEC=/usr/bin/ccache
 ccache -M 50G
 source build/envsetup.sh
-breakfast frogger
-mka bacon
+brunch frogger
 ```
 
 Run the build in `bash` (not `fish`). A full build needs about 32 GB RAM plus swap, because Soong analysis alone can use over 25 GB.
