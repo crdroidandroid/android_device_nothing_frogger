@@ -4,4 +4,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/custom_frogger.mk
+    $(LOCAL_DIR)/lineage_frogger.mk

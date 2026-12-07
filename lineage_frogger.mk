@@ -6,14 +6,18 @@
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
+# Boot animation / screen
+TARGET_SCREEN_HEIGHT := 2720
+TARGET_SCREEN_WIDTH := 1224
+
 $(call inherit-product, device/nothing/frogger/device.mk)
-$(call inherit-product, vendor/custom/config/common_full_phone.mk)
+$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 PRODUCT_BRAND := Nothing
 PRODUCT_DEVICE := frogger
 PRODUCT_MANUFACTURER := Nothing
 PRODUCT_MODEL := A069
-PRODUCT_NAME := custom_frogger
+PRODUCT_NAME := lineage_frogger
 
 PRODUCT_GMS_CLIENTID_BASE := android-nothing
 

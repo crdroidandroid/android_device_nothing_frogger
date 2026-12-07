@@ -1,1 +1,2 @@
 get_prop(platform_app_all, vendor_nothing_feature_prop)
+hal_client_domain(platform_app_all, vendor_hal_qspmhal)
