@@ -22,9 +22,9 @@ NFC     | India(No) Global(Yes)
 ### Note
 Only available for the Nothing Phone (4a)
 
-## Building crDroid 17
+## Building crDroid 13.2
 
-Product: `lineage_frogger` (crDroid 17 / Android 17, branch `17.0`).
+Product: `lineage_frogger` (crDroid 13.2 / Android 17, branch `17.0`).
 
 ```bash
 repo init -u https://github.com/crdroidandroid/android.git -b 17.0 --git-lfs
