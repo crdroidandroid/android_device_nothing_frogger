@@ -46,3 +46,8 @@ ro.vendor.qti.va_aosp.support=1
 ril.subscription.types=NV,RUIM
 ro.telephony.default_network=26,26
 telephony.lteOnCdmaDevice=1
+
+# Nothing Camera
+persist.vendor.camera.privapp.list=org.codeaurora.snapcam,com.nothing.camera
+# Nothing Camera writes this as the EXIF Model tag and fails to save without it
+ro.product.brand_device_name=Nothing Phone (4a)

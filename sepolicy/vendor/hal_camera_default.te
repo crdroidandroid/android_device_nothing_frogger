@@ -7,3 +7,12 @@ get_prop(hal_camera_default, camera_config_prop)
 allow hal_camera_default fwk_camera_service:service_manager find;
 binder_call(hal_camera_default, cameraserver)
 set_prop(hal_camera_default, vendor_camera_ncf_prop)
+
+allow nt_camera_client vendor_hal_camera_service:service_manager find;
+binder_call(nt_camera_client, hal_camera_default)
+binder_call(hal_camera_default, nt_camera_client)
+
+# NPU/DSP acceleration used by NTCamera (QNN HTP over fastrpc)
+allow nt_camera_client adsprpcd_file:dir { search getattr };
+
+allow nt_camera_client vendor_sysfs_graphics:file r_file_perms;

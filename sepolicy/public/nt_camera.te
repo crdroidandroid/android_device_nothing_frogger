@@ -1,0 +1,2 @@
+# Apps that talk to the Nothing camera HAL (NTCamera and its UFS service)
+attribute nt_camera_client;
