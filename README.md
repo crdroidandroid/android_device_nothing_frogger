@@ -40,7 +40,7 @@ brunch frogger
 
 Run the build in `bash` (not `fish`). A full build needs about 32 GB RAM plus swap, because Soong analysis alone can use over 25 GB.
 
-Dependencies are listed in `crdroid.dependencies`. Includes the stock Nothing Camera (`NTCamera`) and its camera HAL from `vendor/nothing/frogger`; the default camera is Aperture.
+Dependencies are listed in `crdroid.dependencies`. Includes the stock Nothing Camera (`NTCamera`) and its camera HAL from `vendor/nothing/frogger`. Aperture is removed, NTCamera is the only camera app.
 
 ## Device picture
 

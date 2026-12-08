@@ -342,4 +342,7 @@
 
      <!-- The amount to scale fullscreen snapshots for Overview and snapshot starting windows. -->
      <item name="config_highResTaskSnapshotScale" format="float" type="dimen">0.7</item>
+
+    <!-- Default navigation mode: 0 = 3-button, 1 = 2-button, 2 = gestural -->
+    <integer name="config_navBarInteractionMode">2</integer>
 </resources>
