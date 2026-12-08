@@ -304,6 +304,8 @@ PRODUCT_COPY_FILES += \
 PRODUCT_ENFORCE_RRO_TARGETS := *
 
 PRODUCT_PACKAGES += \
+    FroggerApertureDevOverlay \
+    FroggerApertureOverlay \
     FroggerDefaults \
     FroggerEuiccOverlay \
     FroggerFrameworksOverlay \

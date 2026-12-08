@@ -9,13 +9,6 @@ android_app {
     sdk_version: "system_current",
     certificate: "platform",
     system_ext_specific: true,
-    // The stock Nothing Camera is the only camera app on this device. Dropping
-    // Aperture from PRODUCT_PACKAGES in the product makefile does not work,
-    // because the packages inherited from crDroid are merged in afterwards.
-    overrides: [
-        "Aperture",
-        "ApertureLensLauncher",
-    ],
     optimize: {
         enabled: false,
     },
