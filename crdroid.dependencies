@@ -1,44 +1,38 @@
 [
   {
-    "repository": "android_hardware_nothing",
+    "repository": "crdroidandroid/android_hardware_nothing",
     "target_path": "hardware/nothing",
-    "remote": "froggerlabs",
-    "branch": "17.0"
+    "branch": "17.0-frogger"
   },
   {
-    "repository": "proprietary_vendor_nothing_frogger",
+    "repository": "crdroidandroid/proprietary_vendor_nothing_frogger",
     "target_path": "vendor/nothing/frogger",
-    "remote": "froggerlabs",
+    "remote": "crdroid-gitlab",
     "branch": "17.0"
   },
   {
-    "repository": "android_kernel_nothing_sm7635",
+    "repository": "crdroidandroid/android_kernel_nothing_sm7635",
     "target_path": "kernel/nothing/sm7635",
-    "remote": "froggerlabs",
     "branch": "17.0"
   },
   {
-    "repository": "android_kernel_nothing_sm7635-modules",
+    "repository": "crdroidandroid/android_kernel_nothing_sm7635-modules",
     "target_path": "kernel/nothing/sm7635-modules",
-    "remote": "froggerlabs",
     "branch": "17.0"
   },
   {
-    "repository": "android_kernel_nothing_sm7635-devicetrees",
+    "repository": "crdroidandroid/android_kernel_nothing_sm7635-devicetrees",
     "target_path": "kernel/nothing/sm7635-devicetrees",
-    "remote": "froggerlabs",
     "branch": "17.0"
   },
   {
-    "repository": "packages_apps_ParanoidGlyph",
+    "repository": "crdroidandroid/android_packages_apps_ParanoidGlyph",
     "target_path": "packages/apps/ParanoidGlyph",
-    "remote": "froggerlabs",
     "branch": "17.0"
   },
   {
-    "repository": "packages_apps_GlyphAdapter",
+    "repository": "crdroidandroid/android_packages_apps_GlyphAdapter",
     "target_path": "packages/apps/GlyphAdapter",
-    "remote": "froggerlabs",
     "branch": "17.0"
   }
 ]
