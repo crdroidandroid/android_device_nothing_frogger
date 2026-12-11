@@ -49,6 +49,12 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 blob_fixups: blob_fixups_user_type = {
+    'vendor/lib64/vendor.nt.hardware.camera.postproc@1.0.so': blob_fixup()
+        .fix_soname(),
+    'vendor/lib64/libntofflinepostproc.so': blob_fixup()
+        .replace_needed('vendor.qti.hardware.camera.postproc@1.0.so', 'vendor.nt.hardware.camera.postproc@1.0.so'),
+    'vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so': blob_fixup()
+        .replace_needed('vendor.qti.hardware.camera.postproc@1.0.so', 'vendor.nt.hardware.camera.postproc@1.0.so'),
     'system_ext/lib64/libwfdservice.so': blob_fixup()
         .replace_needed('android.media.audio.common.types-V4.cpp.so', 'android.media.audio.common.types-V5-cpp.so'),
     'vendor/bin/hw/android.hardware.biometrics.face-service.noth': blob_fixup()

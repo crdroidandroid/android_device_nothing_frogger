@@ -17,3 +17,4 @@ allow nt_camera_client adsprpcd_file:dir { search getattr };
 
 allow nt_camera_client vendor_sysfs_graphics:file r_file_perms;
 binder_call(hal_camera_default, hal_camera_default)
+allow hal_camera_default proc_meminfo:file r_file_perms;
