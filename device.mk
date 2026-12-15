@@ -7,7 +7,9 @@ $(call inherit-product, hardware/qcom-caf/common/common.mk)
 $(call inherit-product, vendor/nothing/frogger/frogger-vendor.mk)
 
 # A/B
-$(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/vabc_features.mk)
+# Plain Virtual A/B (no snapshot compression): the snapshots stay writable, which the
+# backuptool postinstall step needs to restore GApps after an OTA.
+$(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/launch.mk)
 
 PRODUCT_RO_FILE_SYSTEM ?= ext4
 
@@ -26,8 +28,6 @@ AB_OTA_POSTINSTALL_CONFIG += \
 PRODUCT_PACKAGES += \
     checkpoint_gc \
     otapreopt_script
-
-PRODUCT_VIRTUAL_AB_COMPRESSION_METHOD := lz4
 
 # API
 PRODUCT_SHIPPING_API_LEVEL := 35
