@@ -1610,6 +1610,13 @@ vendor/etc/init/vendor.sensors.sscrpcd.rc
 vendor/etc/sensors/config/json.lst
 vendor/etc/sensors/config/qrd_ois_manager.json
 vendor/etc/sensors/config/qsh_ble.json
+vendor/etc/sensors/config/qrd_och191x_0.json
+vendor/etc/sensors/config/qrd_mmc56x3x_0.json
+vendor/etc/sensors/config/qrd_ltr567_0.json
+vendor/etc/sensors/config/qrd_lsm6dsv_0.json
+vendor/etc/sensors/config/qrd_icm536xx_0.json
+vendor/etc/sensors/config/qrd_hx32062secr_0.json
+vendor/etc/sensors/config/milos_qsh_ble_0.json
 vendor/etc/sensors/config/sns_amd.json
 vendor/etc/sensors/config/sns_amd_sw_enabled.json
 vendor/etc/sensors/config/sns_aont.json
