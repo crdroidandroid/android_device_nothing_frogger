@@ -8,6 +8,8 @@ android_app {
     srcs: ["src/**/*.java"],
     sdk_version: "system_current",
     certificate: "platform",
+    // Only privileged apps may write settings that are not public
+    privileged: true,
     system_ext_specific: true,
     optimize: {
         enabled: false,
