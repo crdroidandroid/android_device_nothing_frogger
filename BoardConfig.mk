@@ -269,3 +269,4 @@ WPA_SUPPLICANT_VERSION := VER_0_8_X
 
 # Offline post-processing service for the stock Nothing Camera (frameworks/av)
 $(call soong_config_set_bool,camera,needs_offline_proc,true)
+$(call soong_config_set_bool,camera,skip_package_name_for_video,true)
