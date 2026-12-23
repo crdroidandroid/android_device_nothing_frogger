@@ -3,6 +3,28 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# The Nothing camera service pins its algorithm threads to these groups
+on late-init
+    mkdir /dev/cpuctl/ntcam-algo
+    chown system system /dev/cpuctl/ntcam-algo
+    chown system system /dev/cpuctl/ntcam-algo/cgroup.procs
+    chown system system /dev/cpuctl/ntcam-algo/cpu.shares
+    chown system system /dev/cpuctl/ntcam-algo/tasks
+    chmod 0664 /dev/cpuctl/ntcam-algo/cgroup.procs
+    chmod 0664 /dev/cpuctl/ntcam-algo/cpu.shares
+    chmod 0664 /dev/cpuctl/ntcam-algo/tasks
+
+    mkdir /dev/cpuset/ntcam-algo
+    copy /dev/cpuset/cpus /dev/cpuset/ntcam-algo/cpus
+    copy /dev/cpuset/mems /dev/cpuset/ntcam-algo/mems
+    chown system camera /dev/cpuset/ntcam-algo
+    chown system camera /dev/cpuset/ntcam-algo/cgroup.procs
+    chown system camera /dev/cpuset/ntcam-algo/cpus
+    chown system system /dev/cpuset/ntcam-algo/tasks
+    chmod 0664 /dev/cpuset/ntcam-algo/cgroup.procs
+    chmod 0664 /dev/cpuset/ntcam-algo/cpus
+    chmod 0664 /dev/cpuset/ntcam-algo/tasks
+
 on fs
     mkdir /mnt/vendor/persist/camera 0777 cameraserver cameraserver
 
