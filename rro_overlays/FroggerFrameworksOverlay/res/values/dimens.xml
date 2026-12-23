@@ -21,4 +21,9 @@
          Do not read this dimen directly. Use {@link SystemBarUtils#getStatusBarHeight} instead.
          -->
     <dimen name="status_bar_height_portrait">162px</dimen>
+
+    <!-- Height of area above QQS where battery/time go. Some users read it directly (double tap
+         to sleep in the shade), so it has to cover the whole status bar.
+         -->
+    <dimen name="quick_qs_offset_height">162px</dimen>
 </resources>
