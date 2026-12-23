@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<permissions>
+    <!-- The Nothing camera service runs as cameraserver. Without the camera permission it gets
+         camera characteristics with all vendor tags removed, including the dual camera
+         calibration that portrait processing needs. Stock grants the same permissions. -->
+    <assign-permission name="android.permission.CAMERA" uid="cameraserver" />
+    <assign-permission name="android.permission.SYSTEM_CAMERA" uid="cameraserver" />
+</permissions>
