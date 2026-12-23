@@ -345,4 +345,10 @@
 
     <!-- Default navigation mode: 0 = 3-button, 1 = 2-button, 2 = gestural -->
     <integer name="config_navBarInteractionMode">2</integer>
+
+    <!-- Let the light sensor adjust the brightness while dozing (AOD) -->
+    <bool name="config_allowAutoBrightnessWhileDozing">true</bool>
+
+    <!-- Scale of the auto brightness curve while dozing, stock AOD tops out at about 0.27 -->
+    <fraction name="config_screenAutoBrightnessDozeScaleFactor">27%</fraction>
 </resources>
